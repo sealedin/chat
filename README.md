@@ -4,7 +4,7 @@ purpose: Overview of the SealedIn chat site and how it is deployed on GitHub Pag
 
 # SealedIn chat
 
-Browser chat for the SealedIn API at `chat.sealedin.ai`. Plain static site in `site/`, no build step, no analytics or third-party scripts.
+`chat.sealedin.ai` redirects to the chat for the SealedIn API, which a partner runs at `oniongpt.xyz`. Plain static site in `site/`, no build step, no analytics or third-party scripts.
 
 Preview: `python3 -m http.server 4174 --directory site`.
 
